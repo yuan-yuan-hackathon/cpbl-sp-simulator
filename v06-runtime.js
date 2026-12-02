@@ -29,10 +29,15 @@ function v06InferProfiles(bundle,x,bh,ph,balls,strikes){
  const now=v06Probs(bundle.pitch,{...input,balls_before:balls,strikes_before:strikes});
  return {before:future[balls][strikes],after:v06Absorb(now,future,balls,strikes)};
 }
+// League-average batter: prior contact means with a typical history count. batter_prior carries
+// history_n = 0, which the models read as "no track record" (more K: 0-0 K 19.8% vs 15.7% actual).
+// 86 = median history_n at the 2026-06-30 cutoff over training-period PAs; must equal trace_model.NEUTRAL_BATTER_HISTORY_N.
+const V06_NEUTRAL_BATTER_HISTORY_N=86;
+function v06NeutralBatter(profiles){return [...profiles.batter_prior.slice(0,3),V06_NEUTRAL_BATTER_HISTORY_N];}
 // Batter-side and event values: league-average current batter, actual pitcher.
 function v06Infer(bundle,x,batterId,pitcherId,balls,strikes){
  const profiles=bundle.profiles,pit=profiles.pitchers[v06Id(pitcherId)];
- return {...v06InferProfiles(bundle,x,profiles.batter_prior,pit||profiles.pitcher_prior,balls,strikes),batterFallback:false,batterBaseline:"league_average",pitcherFallback:!pit};
+ return {...v06InferProfiles(bundle,x,v06NeutralBatter(profiles),pit||profiles.pitcher_prior,balls,strikes),batterFallback:false,batterBaseline:"league_average",pitcherFallback:!pit};
 }
 // Pitcher-side values: actual current batter, league-average pitcher.
 function v06InferPitcherNeutral(bundle,x,batterId,balls,strikes){
