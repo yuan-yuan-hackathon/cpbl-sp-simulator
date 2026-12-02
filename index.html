@@ -274,7 +274,8 @@ function stageAttribution({qBefore,qAfter,branch,classes,result,pOut}){
   const pitcher=e0-e1,total=value-e0,event=value-e1;
   const relevant=['CONTACT_OUT','1B','2B','3B'].includes(result);
   if(!relevant)return {e0,e1,e2:null,value,pitcher,batter:null,fielding:null,total,event,error:null};
-  const ids=['1B','2B','3B'].map(c=>classes.indexOf(c));
+  // V_safe mixes what the v0.5 out model calls "not out" (1B, 2B, 3B and OTHER = E/FC); classes absent from a model are skipped.
+  const ids=['1B','2B','3B','OTHER'].map(c=>classes.indexOf(c)).filter(i=>i>=0);
   const mass=ids.reduce((sum,i)=>sum+qAfter[i],0);
   const safe=mass>0?ids.reduce((sum,i)=>sum+qAfter[i]*branch[i],0)/mass:ids.reduce((sum,i)=>sum+branch[i],0)/ids.length;
   const p=Math.max(0,Math.min(1,pOut));
