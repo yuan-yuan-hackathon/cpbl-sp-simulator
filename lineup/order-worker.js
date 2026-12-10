@@ -1,0 +1,2 @@
+importScripts('engine.js','order-search.js');
+self.onmessage=({data:x})=>{try{const t=performance.now(),results={};for(const side of x.sides){results[side]=OrderSearch.modelSearch(LineupEngine,x.model,x[side],x.pitcher,{mode:x.mode,progress:calls=>postMessage({type:'progress',side,calls})});}postMessage({type:'result',results,ms:performance.now()-t});}catch(e){postMessage({type:'error',message:e.message});}};

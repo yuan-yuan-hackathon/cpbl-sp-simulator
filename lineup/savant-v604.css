@@ -1,0 +1,46 @@
+/* V6.0.4: homepage typography and geometry, scoped to the shared navigation. */
+body > nav.spv6-nav, body > nav.spv6-nav * {
+  box-sizing: border-box !important;
+  font-family: Arial, 'Microsoft JhengHei', sans-serif !important;
+}
+body > nav.spv6-nav {
+  display:flex !important; align-items:center !important; justify-content:space-between !important;
+  flex-wrap:wrap !important; gap:16px !important; width:100% !important; max-width:1500px !important;
+  margin:0 auto !important; padding:16px clamp(16px,4vw,56px) !important;
+  background:#fff !important; border:0 !important; border-bottom:2px solid #171717 !important;
+  font-size:16px !important; font-weight:400 !important; line-height:1.55 !important;
+  letter-spacing:normal !important; text-align:left !important;
+}
+body > nav.spv6-nav a.spv6-brand {
+  display:flex !important; align-items:center !important; gap:10px !important;
+  font-size:16px !important; line-height:1.55 !important; letter-spacing:.04em !important;
+  margin:0 !important; padding:0 !important; border:0 !important;
+}
+body > nav.spv6-nav a.spv6-brand b {
+  font-size:27px !important; font-weight:700 !important; line-height:1 !important;
+  letter-spacing:.04em !important; color:#be3455 !important;
+}
+body > nav.spv6-nav a.spv6-brand span {
+  font-size:12px !important; font-weight:650 !important; line-height:1.55 !important;
+  letter-spacing:.04em !important; color:#be3455 !important;
+}
+body > nav.spv6-nav .spv6-navlinks {
+  display:flex !important; align-items:center !important; flex-wrap:wrap !important;
+  gap:8px 20px !important; margin:0 !important; padding:0 !important;
+  font-size:14px !important; font-weight:700 !important; line-height:1.55 !important;
+}
+body > nav.spv6-nav .spv6-navlinks a {
+  color:#be3455 !important; font-size:inherit !important; font-weight:700 !important;
+  line-height:1.55 !important; letter-spacing:normal !important;
+  margin:0 !important; padding:0 !important; border:0 !important; white-space:nowrap;
+}
+body > nav.spv6-nav a {text-decoration:none !important; background:transparent !important;}
+body > nav.spv6-nav a:hover {text-decoration:underline !important;}
+body > nav.spv6-nav a:focus-visible {outline:3px solid #be3455 !important;outline-offset:3px;}
+@media(max-width:650px){body > nav.spv6-nav .spv6-navlinks{gap:7px 13px !important;font-size:13px !important;}}
+/* Override the single-event page's more specific legacy navigation rule. */
+body:has(#spv6-event):has(#map) > nav.spv6-nav,
+body:has(#spv6-event):has(#map) > nav.spv6-nav * {
+  font-family:Arial, 'Microsoft JhengHei', sans-serif !important;
+}
+body > nav.spv6-nav a.spv6-brand {color:#be3455 !important;}

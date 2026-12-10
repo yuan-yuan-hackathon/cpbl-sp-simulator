@@ -1,0 +1,14 @@
+/* V6.0.2: ten requested visual corrections only. */
+.spv6-intro h1{font-weight:650!important}
+body.lineup-product .hero-copy h1{color:#000!important}
+main.tech .toc{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;justify-content:stretch}
+main.tech .toc a{text-align:center;box-sizing:border-box;min-width:0}
+main.tech #chain .diagram + .formula{margin-top:20px}
+body.lineup-product #verdict{color:#000!important}
+body.lineup-product #teams + #apply{margin-top:24px}
+.spv6-nav .spv6-brand span,.spv6-nav .spv6-navlinks a{color:#be3455!important}
+/* The visual-only observer supplies actual row geometry, including after dragging and filtering. */
+.lineup-product .compare.spv602-aligned #preview-a{margin-top:0;margin-bottom:0;padding-top:var(--spv602-offset,0px);box-sizing:border-box}
+.lineup-product .compare.spv602-aligned #preview-a > li{height:var(--spv602-height,auto);min-height:0;box-sizing:border-box;margin:0;padding-top:0;padding-bottom:0;align-content:center}
+@media(max-width:700px){main.tech .toc{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:360px){main.tech .toc{grid-template-columns:repeat(2,minmax(0,1fr))}}

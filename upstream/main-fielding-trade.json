@@ -1,0 +1,413 @@
+{
+  "version": "main-fielding-trade-20261210-v1",
+  "source_main_commit": "49ceaacd47dd218dcad79e670a544e95eaa15b89",
+  "screen_rank": 2,
+  "trade": "張皓崴 / 林子昱",
+  "value_basis": "raw situational fielding_residual_runs = E2 - V; actual next batter; no centering; no substitution with individual-contribution values",
+  "main_allocation_accounting_verified": true,
+  "source_coverage": {
+    "eligible_PAs": 21776,
+    "contact_value_events": 15258,
+    "allocated_events": 13382,
+    "unallocated_contact_events": 1876,
+    "allocated_contact_fraction": 0.8770481059116529
+  },
+  "hitter_historical_positions": [
+    {
+      "position": "2B",
+      "events": 91,
+      "SP": 0.2828437064073413
+    },
+    {
+      "position": "CF",
+      "events": 609,
+      "SP": 1.053632684158505
+    },
+    {
+      "position": "RF",
+      "events": 129,
+      "SP": -2.3727635919529875
+    }
+  ],
+  "configurations": [
+    {
+      "side": "A",
+      "label": "統一：邱智呈轉中外野，朱迦恩補右外野",
+      "legal_position_assignment": true,
+      "position_assignment": [
+        {
+          "player_id": "cpbl:0000005531",
+          "position": "CF",
+          "observed_games": 39
+        },
+        {
+          "player_id": "cpbl:0000005522",
+          "position": "RF",
+          "observed_games": 44
+        },
+        {
+          "player_id": "cpbl:0000001804",
+          "position": "LF",
+          "observed_games": 74
+        },
+        {
+          "player_id": "cpbl:0000001474",
+          "position": "DH",
+          "observed_games": null
+        },
+        {
+          "player_id": "cpbl:0000002707",
+          "position": "3B",
+          "observed_games": 112
+        },
+        {
+          "player_id": "cpbl:0000006851",
+          "position": "1B",
+          "observed_games": 39
+        },
+        {
+          "player_id": "cpbl:0000007268",
+          "position": "SS",
+          "observed_games": 101
+        },
+        {
+          "player_id": "cpbl:0000002298",
+          "position": "C",
+          "observed_games": 91
+        },
+        {
+          "player_id": "cpbl:0000007071",
+          "position": "2B",
+          "observed_games": 63
+        }
+      ],
+      "opportunity_basis": {
+        "reference_player": "cpbl:0000007037",
+        "reference_position": "CF",
+        "onfield_contact_events": 609,
+        "meaning": "609 tracked, allocated team contact plays while Zhang was in CF; same count for all changed outfield positions, not his personal fielding chances or full-season innings."
+      },
+      "changes": [
+        {
+          "position": "RF",
+          "before": {
+            "player_id": "cpbl:0000005531",
+            "name": "邱智呈",
+            "position": "RF",
+            "onfield_contact_events": 524,
+            "historical_SP": -5.567164399483089,
+            "SP_per_onfield_contact": -0.010624359540998262,
+            "observed_games": 44,
+            "first_half_events": 137,
+            "later_events": 387,
+            "first_half_SP": -1.6496139420944873,
+            "later_SP": -3.9175504573886024,
+            "teams": [
+              "統一7-ELEVEn獅"
+            ]
+          },
+          "after": {
+            "player_id": "cpbl:0000005522",
+            "name": "朱迦恩",
+            "position": "RF",
+            "onfield_contact_events": 615,
+            "historical_SP": -5.522573311257215,
+            "SP_per_onfield_contact": -0.008979794002044253,
+            "observed_games": 44,
+            "first_half_events": 459,
+            "later_events": 156,
+            "first_half_SP": -1.1666363995440752,
+            "later_SP": -4.3559369117131395,
+            "teams": [
+              "統一7-ELEVEn獅"
+            ]
+          },
+          "historical_rate_delta_at_equal_balls": 1.0015404132229913,
+          "after_exposure_multiplier": 0.9902439024390244,
+          "matched_context_diagnostic": {
+            "supported_reference_balls": 368,
+            "reference_balls": 609,
+            "coverage": 0.6042692939244664,
+            "supported_delta_only": -1.1459934796552576,
+            "minimum_each_player_per_stratum": 5,
+            "strata": "outs, bases, launch angle <10/10-25/>=25, bearing <-15/-15..15/>=15; no extrapolation to unsupported strata"
+          }
+        },
+        {
+          "position": "CF",
+          "before": {
+            "player_id": "cpbl:0000007037",
+            "name": "張皓崴",
+            "position": "CF",
+            "onfield_contact_events": 609,
+            "historical_SP": 1.0536326841585053,
+            "SP_per_onfield_contact": 0.0017301029296527182,
+            "observed_games": 38,
+            "first_half_events": 2,
+            "later_events": 607,
+            "first_half_SP": 0.0,
+            "later_SP": 1.0536326841585049,
+            "teams": [
+              "統一7-ELEVEn獅"
+            ]
+          },
+          "after": {
+            "player_id": "cpbl:0000005531",
+            "name": "邱智呈",
+            "position": "CF",
+            "onfield_contact_events": 529,
+            "historical_SP": -0.8407277459195451,
+            "SP_per_onfield_contact": -0.0015892774024944142,
+            "observed_games": 39,
+            "first_half_events": 289,
+            "later_events": 240,
+            "first_half_SP": -2.1750460407960372,
+            "later_SP": 1.334318294876492,
+            "teams": [
+              "統一7-ELEVEn獅"
+            ]
+          },
+          "historical_rate_delta_at_equal_balls": -2.0215026222776036,
+          "after_exposure_multiplier": 1.1512287334593572,
+          "matched_context_diagnostic": {
+            "supported_reference_balls": 355,
+            "reference_balls": 609,
+            "coverage": 0.5829228243021346,
+            "supported_delta_only": 0.48885692201941716,
+            "minimum_each_player_per_stratum": 5,
+            "strata": "outs, bases, launch angle <10/10-25/>=25, bearing <-15/-15..15/>=15; no extrapolation to unsupported strata"
+          }
+        }
+      ],
+      "historical_rate_delta_at_equal_balls": -1.0199622090546123,
+      "add_to_lineup_forecast": false
+    },
+    {
+      "side": "C",
+      "label": "味全：張皓崴接替王順和守右外野",
+      "legal_position_assignment": true,
+      "position_assignment": [
+        {
+          "player_id": "cpbl:0000005549",
+          "position": "CF",
+          "observed_games": 119
+        },
+        {
+          "player_id": "cpbl:0000001318",
+          "position": "1B",
+          "observed_games": 101
+        },
+        {
+          "player_id": "cpbl:0000005542",
+          "position": "SS",
+          "observed_games": 102
+        },
+        {
+          "player_id": "cpbl:0000005545",
+          "position": "3B",
+          "observed_games": 99
+        },
+        {
+          "player_id": "cpbl:0000005540",
+          "position": "2B",
+          "observed_games": 108
+        },
+        {
+          "player_id": "cpbl:0000007037",
+          "position": "RF",
+          "observed_games": 8
+        },
+        {
+          "player_id": "cpbl:0000000743",
+          "position": "LF",
+          "observed_games": 85
+        },
+        {
+          "player_id": "cpbl:0000005291",
+          "position": "C",
+          "observed_games": 79
+        },
+        {
+          "player_id": "cpbl:0000007304",
+          "position": "DH",
+          "observed_games": null
+        }
+      ],
+      "opportunity_basis": {
+        "reference_player": "cpbl:0000007037",
+        "reference_position": "CF",
+        "onfield_contact_events": 609,
+        "meaning": "609 tracked, allocated team contact plays while Zhang was in CF; same count for all changed outfield positions, not his personal fielding chances or full-season innings."
+      },
+      "changes": [
+        {
+          "position": "RF",
+          "before": {
+            "player_id": "cpbl:0000006216",
+            "name": "王順和",
+            "position": "RF",
+            "onfield_contact_events": 941,
+            "historical_SP": -4.128183516178846,
+            "SP_per_onfield_contact": -0.004387017551730973,
+            "observed_games": 68,
+            "first_half_events": 541,
+            "later_events": 400,
+            "first_half_SP": -2.7733090899085333,
+            "later_SP": -1.3548744262703125,
+            "teams": [
+              "味全龍"
+            ]
+          },
+          "after": {
+            "player_id": "cpbl:0000007037",
+            "name": "張皓崴",
+            "position": "RF",
+            "onfield_contact_events": 129,
+            "historical_SP": -2.3727635919529875,
+            "SP_per_onfield_contact": -0.018393516216689824,
+            "observed_games": 8,
+            "first_half_events": 13,
+            "later_events": 116,
+            "first_half_SP": -0.002602490784207915,
+            "later_SP": -2.37016110116878,
+            "teams": [
+              "統一7-ELEVEn獅"
+            ]
+          },
+          "historical_rate_delta_at_equal_balls": -8.529957686959941,
+          "after_exposure_multiplier": 4.72093023255814,
+          "matched_context_diagnostic": {
+            "supported_reference_balls": 104,
+            "reference_balls": 609,
+            "coverage": 0.17077175697865354,
+            "supported_delta_only": 0.05016940121500379,
+            "minimum_each_player_per_stratum": 5,
+            "strata": "outs, bases, launch angle <10/10-25/>=25, bearing <-15/-15..15/>=15; no extrapolation to unsupported strata"
+          }
+        }
+      ],
+      "historical_rate_delta_at_equal_balls": -8.529957686959941,
+      "add_to_lineup_forecast": false
+    },
+    {
+      "side": "C",
+      "label": "味全：張皓崴打 DH，曾聖安補右外野",
+      "legal_position_assignment": true,
+      "position_assignment": [
+        {
+          "player_id": "cpbl:0000005549",
+          "position": "CF",
+          "observed_games": 119
+        },
+        {
+          "player_id": "cpbl:0000001318",
+          "position": "1B",
+          "observed_games": 101
+        },
+        {
+          "player_id": "cpbl:0000005542",
+          "position": "SS",
+          "observed_games": 102
+        },
+        {
+          "player_id": "cpbl:0000005545",
+          "position": "3B",
+          "observed_games": 99
+        },
+        {
+          "player_id": "cpbl:0000005540",
+          "position": "2B",
+          "observed_games": 108
+        },
+        {
+          "player_id": "cpbl:0000007037",
+          "position": "DH",
+          "observed_games": null
+        },
+        {
+          "player_id": "cpbl:0000000743",
+          "position": "LF",
+          "observed_games": 85
+        },
+        {
+          "player_id": "cpbl:0000005291",
+          "position": "C",
+          "observed_games": 79
+        },
+        {
+          "player_id": "cpbl:0000007304",
+          "position": "RF",
+          "observed_games": 38
+        }
+      ],
+      "opportunity_basis": {
+        "reference_player": "cpbl:0000007037",
+        "reference_position": "CF",
+        "onfield_contact_events": 609,
+        "meaning": "609 tracked, allocated team contact plays while Zhang was in CF; same count for all changed outfield positions, not his personal fielding chances or full-season innings."
+      },
+      "changes": [
+        {
+          "position": "RF",
+          "before": {
+            "player_id": "cpbl:0000006216",
+            "name": "王順和",
+            "position": "RF",
+            "onfield_contact_events": 941,
+            "historical_SP": -4.128183516178846,
+            "SP_per_onfield_contact": -0.004387017551730973,
+            "observed_games": 68,
+            "first_half_events": 541,
+            "later_events": 400,
+            "first_half_SP": -2.7733090899085333,
+            "later_SP": -1.3548744262703125,
+            "teams": [
+              "味全龍"
+            ]
+          },
+          "after": {
+            "player_id": "cpbl:0000007304",
+            "name": "曾聖安",
+            "position": "RF",
+            "onfield_contact_events": 584,
+            "historical_SP": 1.7698265310716508,
+            "SP_per_onfield_contact": 0.0030305248819720047,
+            "observed_games": 38,
+            "first_half_events": 331,
+            "later_events": 253,
+            "first_half_SP": -1.7931087852052467,
+            "later_SP": 3.5629353162768975,
+            "teams": [
+              "味全龍"
+            ]
+          },
+          "historical_rate_delta_at_equal_balls": 4.517283342125114,
+          "after_exposure_multiplier": 1.042808219178082,
+          "matched_context_diagnostic": {
+            "supported_reference_balls": 359,
+            "reference_balls": 609,
+            "coverage": 0.5894909688013136,
+            "supported_delta_only": -0.7326872323389403,
+            "minimum_each_player_per_stratum": 5,
+            "strata": "outs, bases, launch angle <10/10-25/>=25, bearing <-15/-15..15/>=15; no extrapolation to unsupported strata"
+          }
+        }
+      ],
+      "historical_rate_delta_at_equal_balls": 4.517283342125114,
+      "add_to_lineup_forecast": false
+    }
+  ],
+  "limitations": [
+    "Same-year historical rate scenarios, not observed post-trade effects or proof of fielding skill.",
+    "Fielding rates per tracked team contact play depend on ball difficulty, base-out contexts and responsibility inference; coarse common-context diagnostic is partial and not causal.",
+    "Original E2-V values and saved responsibility weights unchanged.",
+    "Do not add historical fielding SP deltas to lineup expected-run deltas: the probability model already includes observed hit/out outcomes and additivity or double-count removal is unverified.",
+    "No claim that 609 tracked allocated contacts cover all season fielding opportunities.",
+    "Fixed lineup role scenarios; no actual schedule or defensive innings model. Pitcher fielding and baserunning not included."
+  ],
+  "source_sha256": {
+    "work_local/main-value-validation/main_value_allocations.csv.gz": "03bc780778338fb5821a603b951e0d1f8b1d7068a9fb1d06b084c94e5c445fb9",
+    "models/defense/experiments/hit-responsibility-20261209/reports/main_value_player_totals.csv": "afea25163a678d4a81c686aad4bcee1f52a009aab0fe26d71aba6f4465d8f567",
+    "models/defense/experiments/hit-responsibility-20261209/main_source_lock.json": "1108d9025eb44672c1f4fb65bdef53232a577349ad39fca6e4757e9af45af483"
+  }
+}

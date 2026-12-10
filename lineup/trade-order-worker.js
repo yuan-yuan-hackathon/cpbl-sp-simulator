@@ -1,0 +1,2 @@
+importScripts('engine.js','order-search.js','trade-order-engine.js');
+self.onmessage=({data:x})=>{try{const t=performance.now();const results=TradeOrder.optimize(x.sides,(ids,opts)=>OrderSearch.modelSearch(LineupEngine,x.model,ids,null,opts),x.mode,p=>postMessage({type:'progress',...p}));postMessage({type:'result',results,ms:performance.now()-t});}catch(e){postMessage({type:'error',message:e.message});}};

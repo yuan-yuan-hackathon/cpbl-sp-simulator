@@ -1,0 +1,27 @@
+/* Shared two-level navigation. Only header geometry and root scroll gutter are normalized. */
+html:has(body.sp-nav-v632){overflow-y:scroll;scrollbar-gutter:stable;}
+html body.sp-nav-v632{margin:0!important;padding:0!important;max-width:none!important;width:auto!important;min-width:0!important;}
+#sp-header-v632,#sp-header-v632 *{box-sizing:border-box!important;font-family:Arial,'Microsoft JhengHei',sans-serif!important;}
+#sp-header-v632{--sp-nav-pad:clamp(16px,4vw,56px);display:block!important;position:relative!important;inset:auto!important;width:100%!important;max-width:none!important;margin:0!important;padding:0!important;border:0!important;background:white!important;color:#142f36!important;}
+#sp-header-v632 .sp-nav-row{display:flex!important;align-items:center!important;justify-content:space-between!important;flex-wrap:wrap!important;gap:10px 20px!important;max-width:1500px!important;width:100%!important;margin:0 auto!important;padding:0 var(--sp-nav-pad)!important;border:0!important;background:transparent!important;position:static!important;line-height:1.5!important;}
+#sp-header-v632 .sp-primary{min-height:64px!important;}
+#sp-header-v632 .sp-secondary{min-height:60px!important;}
+#sp-header-v632 .sp-primary-shell{border-bottom:2px solid #171717!important;}
+#sp-header-v632 .sp-secondary-shell{border-bottom:1px solid #ddd!important;max-width:1500px!important;margin:0 auto!important;}
+#sp-header-v632 .sp-primary-brand,#sp-header-v632 .sp-secondary-brand{display:flex!important;align-items:center!important;gap:10px!important;flex:none!important;margin:0!important;padding:0!important;border:0!important;white-space:nowrap!important;}
+#sp-header-v632 .sp-primary-brand b{font-size:27px!important;line-height:1!important;letter-spacing:.04em!important;font-weight:700!important;color:#be3455!important;}
+#sp-header-v632 .sp-primary-brand span{font-size:12px!important;line-height:1.5!important;letter-spacing:.04em!important;font-weight:700!important;color:#be3455!important;}
+#sp-header-v632 .sp-secondary-brand{font-size:14px!important;font-weight:600!important;letter-spacing:.1em!important;color:#142f36!important;gap:5px!important;}
+#sp-header-v632 .sp-secondary-brand span{color:#be3455!important;}
+#sp-header-v632 .sp-nav-links{display:flex!important;align-items:center!important;justify-content:flex-end!important;flex-wrap:wrap!important;gap:8px 20px!important;margin:0!important;padding:0!important;border:0!important;min-width:0!important;}
+#sp-header-v632 a{color:#be3455!important;background:transparent!important;border:0!important;margin:0!important;padding:0!important;box-shadow:none!important;text-decoration:none!important;line-height:1.5!important;white-space:nowrap!important;letter-spacing:normal!important;}
+#sp-header-v632 .sp-primary .sp-nav-links a{font-size:14px!important;font-weight:700!important;}
+#sp-header-v632 .sp-secondary .sp-nav-links a{font-size:14px!important;font-weight:500!important;}
+#sp-header-v632 a[aria-current=page],#sp-header-v632 a.active,#sp-header-v632 a:hover{text-decoration:underline!important;text-underline-offset:5px!important;}
+#sp-header-v632 a:focus-visible{outline:2px solid #be3455!important;outline-offset:4px!important;}
+@media(max-width:1050px){#sp-header-v632 .sp-nav-row{padding-block:12px!important;gap:10px!important;}#sp-header-v632 .sp-nav-links{justify-content:flex-start!important;gap:8px 16px!important;}}
+@media(max-width:600px){#sp-header-v632 .sp-nav-row{align-items:flex-start!important;flex-direction:column!important;}#sp-header-v632 .sp-nav-links a{font-size:13px!important;}}
+/* In narrow layouts both secondary rows reserve room for wrapped links. */
+@media(max-width:1050px){#sp-header-v632 .sp-secondary{min-height:76px!important;}}
+@media(max-width:600px){#sp-header-v632 .sp-secondary{min-height:108px!important;justify-content:flex-start!important;}}
+@media(max-width:360px){#sp-header-v632 .sp-secondary{min-height:132px!important;}}
