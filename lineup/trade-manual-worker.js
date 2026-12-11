@@ -1,0 +1,3 @@
+importScripts('engine.js','trade-engine.js');
+let model;const cache=new Map();const E={evaluate(m,ids,p){const key=JSON.stringify([ids,p]);if(!cache.has(key)){cache.set(key,{runs:LineupEngine.evaluate(m,ids,p).runs});if(cache.size>4096)cache.delete(cache.keys().next().value);}return cache.get(key);}};
+self.onmessage=({data:x})=>{try{if(x.type==='init'){model=x.model;cache.clear();postMessage({type:'ready'});}else if(x.type==='run'){const t=performance.now(),results=[];for(const s of x.inputs){results.push(TradeScenario.evaluate(E,model,s));postMessage({type:'progress',done:results.length});}postMessage({type:'result',results,ms:performance.now()-t});}}catch(e){postMessage({type:'error',message:e.message});}};

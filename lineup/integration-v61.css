@@ -1,0 +1,1 @@
+.spv6-grid{grid-template-columns:repeat(5,minmax(0,1fr))!important}.spv6-navlinks a[href*="upstream/"]{color:#be3455!important}.sp-bridge{margin:16px 0;padding:12px;border-left:3px solid #be3455;background:#f2f2f2}@media(max-width:1050px){.spv6-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}@media(max-width:480px){.spv6-grid{grid-template-columns:1fr!important}}

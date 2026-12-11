@@ -1,0 +1,32 @@
+/* V6.3.3: layout only; loaded on four specific pages after existing styles. */
+body.sp-upstream > main .app-grid > .workspace,
+body.sp-upstream > main > .more-resources {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none !important;
+  min-width: 0;
+  margin-inline: 0 !important;
+}
+body.sp-upstream > main > .more-resources { margin-block-start: 24px; }
+body.sp-upstream > main .filter-panel,
+body.sp-upstream > main #itComparisonPanel,
+body.sp-upstream > main #teamPositionPanel,
+body.sp-upstream > main > .method.panel { padding: clamp(17px, 2vw, 24px); }
+body.sp-upstream > main > .more-resources > p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+  margin: 16px 0 24px;
+  padding-inline: clamp(17px, 2vw, 24px);
+}
+body.sp-upstream > main > .more-resources > h2 { padding-inline: clamp(17px, 2vw, 24px); }
+/* Space between the paired player/result cards and their action rows. */
+body.lineup-product #teams + .auto-controls { margin-block-start: 20px !important; gap: 12px !important; }
+body.lineup-product #output + #download,
+body.lineup-product #teams + #apply,
+body.lineup-product #sides + #run { margin-block-start: 20px !important; }
+body.lineup-product #trade-order #trade-order-start,
+body.lineup-product #trade-order #trade-order-stop { margin-block-start: 16px; }
+body.lineup-product #trade-order #trade-order-start { margin-inline-end: 8px; }
+/* Preserve original controls, visibility, and event handlers. */

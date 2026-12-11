@@ -1,0 +1,47 @@
+/* V6.0.3 — scoped visual refinement; no changes to controls or engines. */
+.spv6-nav .spv6-brand b{color:#be3455!important;font-weight:700!important}
+.spv6-nav .spv6-brand span{color:#be3455!important;font-weight:650!important}
+.spv6-nav .spv6-navlinks a{color:#be3455!important;font-weight:700!important}
+body.lineup-product #scenario #sides + #run{margin-top:24px}
+body.lineup-product #trade-order-mode{margin-bottom:16px}
+main.tech > section.panel{max-width:960px;width:100%;box-sizing:border-box;margin-left:auto;margin-right:auto}
+body:has(#file):has(#sides) main > header.panel{border-top:3px solid #be3455;margin-top:18px}
+/* Single-event simulator: match the existing site's palette without changing SVGs,
+   hit-testing, controls, visibility, data, or script execution. */
+html:has(#spv6-event):has(#map):has(#batter) {--paper:#fff;--deep:#142f36;--ink:#142f36;--line:#ddd;--red:#be3455;--blue:#be3455;--color-large:#171717;--color-medium:#142f36;--color-body:#171717}
+body:has(#spv6-event):has(#map):has(#batter){background:#fff!important;color:#171717!important;font-family:system-ui,'Microsoft JhengHei',sans-serif!important}
+body:has(#spv6-event):has(#map) .spv6-hub,body:has(#spv6-event):has(#map) .spv6-nav{font-family:system-ui,'Microsoft JhengHei',sans-serif!important}
+body:has(#spv6-event):has(#map) .spv6-hub h1{color:#be3455!important}
+body:has(#spv6-event):has(#map) .spv6-hub .spv6-num,body:has(#spv6-event):has(#map) .spv6-hub .spv6-go{color:#be3455!important}
+body:has(#spv6-event):has(#map) .spv6-hub p:not(.spv6-kicker),body:has(#spv6-event):has(#map) .spv6-tile>span:not(.spv6-num):not(.spv6-go){color:#545454!important}
+body:has(#spv6-event):has(#map) main{max-width:1500px;margin:auto;padding:22px clamp(16px,4vw,56px) 28px}
+body:has(#spv6-event):has(#map) main>header{background:#f2f2f2!important;border:0!important;border-top:3px solid #be3455!important;border-radius:5px;margin:0 0 22px;padding:25px 24px}
+body:has(#spv6-event):has(#map) main>header h1{font-size:clamp(30px,4vw,48px)!important;font-weight:650!important;color:#171717!important;letter-spacing:-.025em}
+body:has(#spv6-event):has(#map) main>header p{color:#545454!important;font-size:16px!important}
+body:has(#spv6-event):has(#map) main .top-site-nav a{border-color:#ddd;background:#fff;color:#be3455!important;border-radius:4px}
+body:has(#spv6-event):has(#map) main .top-site-nav a[aria-current=page]{background:#faeef1;border-color:#be3455}
+body:has(#spv6-event):has(#map) main .layout>div:first-child,body:has(#spv6-event):has(#map) main .layout>div:last-child>.card{background:#fff!important;border:1px solid #ddd!important;border-radius:6px;box-shadow:none}
+body:has(#spv6-event):has(#map) main .layout>div:last-child>.card:first-child{border-top:3px solid #be3455!important}
+body:has(#spv6-event):has(#map) main .card h2,body:has(#spv6-event):has(#map) main .card h3{color:#171717!important;font-weight:650!important;border-color:#ddd!important}
+body:has(#spv6-event):has(#map) main .card{border-color:#ddd!important}
+body:has(#spv6-event):has(#map) main .card select,body:has(#spv6-event):has(#map) main .card input:not([type=checkbox]):not([type=range]):not([type=radio]),body:has(#spv6-event):has(#map) main .card .bases label{background:#fff!important;border-color:#bdbdbd!important;border-radius:4px;color:#171717!important}
+body:has(#spv6-event):has(#map) main .card select{min-height:40px}
+body:has(#spv6-event):has(#map) main .card button:not(:disabled){background:#be3455;color:#fff!important;border:1px solid #be3455;border-radius:4px;padding:8px 12px;font-weight:650}
+body:has(#spv6-event):has(#map) main .card .bases label:has(input:checked){background:#faeef1!important;border-color:#be3455!important}
+body:has(#spv6-event):has(#map) main input[type=range],body:has(#spv6-event):has(#map) main input[type=checkbox],body:has(#spv6-event):has(#map) main input[type=radio]{accent-color:#be3455}
+body:has(#spv6-event):has(#map) main :is(select,input,button,a):focus-visible{outline:2px solid #be3455;outline-offset:2px}
+body:has(#spv6-event):has(#map) main .card .metric{background:#f2f2f2;border-color:#ddd!important;border-radius:4px;padding:12px}
+body:has(#spv6-event):has(#map) main .card .metrics{gap:8px}
+body:has(#spv6-event):has(#map) main .card .metric b{color:#142f36!important}
+body:has(#spv6-event):has(#map) main .card .metric b.positive,body:has(#spv6-event):has(#map) main .card #sp.positive{color:#17674f!important}
+body:has(#spv6-event):has(#map) main .card .metric b.negative,body:has(#spv6-event):has(#map) main .card #sp.negative{color:#be3455!important}
+body:has(#spv6-event):has(#map) main .card :is(.help,.metric small,#explanation,label){color:#545454!important}
+body:has(#spv6-event):has(#map) main .card :is(.warn,[role=alert]),body:has(#spv6-event):has(#map) main .runs-fallback{color:#865311!important}
+body:has(#spv6-event):has(#map) main .runs-fallback[data-state=failed]{color:#a72749!important}
+body:has(#spv6-event):has(#map) main .card :is(th,td,#explanation){border-color:#ddd!important}
+body:has(#spv6-event):has(#map) main .card .bar{background:#e6e6e6}
+body:has(#spv6-event):has(#map) main .card .bar span{background:#be3455}
+body:has(#spv6-event):has(#map) main .card .stance-badge{border-color:#be3455!important;background:#f2f2f2!important}
+body:has(#spv6-event):has(#map) main .card :is(.pitch-map,.field-map,.trajectory-panel){border-radius:5px}
+body:has(#spv6-event):has(#map) main a{color:#be3455!important}
+body:has(#spv6-event):has(#map) main footer{border-color:#ddd!important;color:#545454!important}
